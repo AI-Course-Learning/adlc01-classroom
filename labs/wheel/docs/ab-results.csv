@@ -1,0 +1,6 @@
+case_id,expected,baseline_sha,model_config,prompt_A_ref,A_observed,A_pass,A_time,A_revisions,prompt_B_ref,B_observed,B_pass,B_time,B_revisions,evidence_ref,execution_mode
+empty,Không quay khi rỗng,,,,,,,,,,,,,,
+one,Chọn đúng nhóm duy nhất,,,,,,,,,,,,,,
+duplicates,Loại tên trùng và whitespace,,,,,,,,,,,,,,
+exhausted,Không chọn lại khi hết nhóm,,,,,,,,,,,,,,
+reload,Giữ lịch sử sau reload,,,,,,,,,,,,,,

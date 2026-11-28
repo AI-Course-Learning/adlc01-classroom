@@ -1,0 +1,17 @@
+{
+  "name": "@adlc01/roombook",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "tsx watch server/src/listen.ts",
+    "dev:client": "vite --host 127.0.0.1 --port 5174 --strictPort",
+    "build": "vite build && tsc -p tsconfig.server.json",
+    "start": "node dist/server/listen.js",
+    "db:reset": "tsx server/src/reset.ts",
+    "test:unit": "vitest run ../../tests/unit",
+    "test:api": "vitest run ../../tests/api",
+    "test:e2e": "playwright test --config ../../playwright.config.ts"
+  }
+}
