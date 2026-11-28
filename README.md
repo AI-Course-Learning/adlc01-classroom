@@ -1,4 +1,5 @@
 # ADLC01 · Repo dùng chung cho GV và sinh viên
+Repo lớp: https://github.com/longd139/adlc01-classroom — `git clone https://github.com/longd139/adlc01-classroom.git`.
 **Bắt đầu:** đọc [setup](docs/setup.md) → [lịch/folder](docs/session-map.md) → [đề SV](docs/student/lab-01.md).
 Node 24+, Git, npm. Tại root: `npm ci`, `npm run check`.
 - Slot1 demo: `npm run dev:counter` (5171).
