@@ -18,3 +18,6 @@ Dùng docs/templates/report.md, mỗi người có quyết định và evidence 
 ## Chấm điểm
 Hai phương án UI phải thể hiện bốn trạng thái: loading, empty, success và error; đối chiếu keyboard và viewport 375px.
 Xem rubric.md; giao diện đẹp/bình chọn không thay điểm LO. Khai báo starter/SV/AI/scripted/recorded.
+
+## Hồ sơ chung
+Cập nhật mục lab này trong docs/evidence-index.md theo docs/templates/evidence-index.md; liên kết artifact thay vì chép lại log. Mỗi người ghi một entry AI log và exit ticket. Áp dụng docs/student/submission-policy.md khi bị chặn công cụ.

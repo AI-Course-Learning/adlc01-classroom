@@ -17,3 +17,9 @@ Dùng docs/templates/report.md, mỗi người có quyết định và evidence 
 
 ## Chấm điểm
 Xem rubric.md; giao diện đẹp/bình chọn không thay điểm LO. Khai báo starter/SV/AI/scripted/recorded.
+
+## Hồ sơ chung
+Cập nhật mục lab này trong docs/evidence-index.md theo docs/templates/evidence-index.md; liên kết artifact thay vì chép lại log. Mỗi người ghi một entry AI log và exit ticket. Áp dụng docs/student/submission-policy.md khi bị chặn công cụ.
+
+## Mốc hoàn thành
+Giữ đúng hai baseline A/B độc lập; dùng khung bảng có sẵn. Ưu tiên năm ca chuẩn và handoff; không dành giờ lab cho animation mới. Nếu A/B đã dùng hết quota, chuyển snapshot/transcript do TA cấp, tự chạy năm ca và ghi mode từng phần; không sửa số liệu hoặc kết luận B luôn tốt hơn.

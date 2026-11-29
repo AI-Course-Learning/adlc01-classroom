@@ -9,3 +9,5 @@ Node 24+, Git, npm. Tại root: `npm ci`, `npm run check`.
 - [Lab2 templates](docs/ab-results.csv), [mẫu báo cáo/log/runbook](docs/templates), [nguồn/trạng thái](docs/sources.md).
 Repo này không chứa đáp án đầy đủ. 501/TODO ở Booking và wheel chưa quay là chủ ý. Chỉ có platform smoke xanh chưa chứng minh năng lực SV.
 GV tạo remote GitHub rồi push **chính thư mục này**, không push thư mục cha có kit riêng. URL thật/SHA do GV công bố. Không có account hay API key thật.
+
+Sinh viên bắt đầu tại [Start here](docs/student/start-here.md), hoàn tất preflight trước lớp và dùng [một evidence index](docs/templates/evidence-index.md). [Hạn nộp/pending](docs/student/submission-policy.md). Hai repo tạm giữ public theo quyết định người phụ trách; không coi tên instructor-private là quyền truy cập thực tế.

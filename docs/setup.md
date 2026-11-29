@@ -15,3 +15,6 @@ Local build/test/Playwright và MCP protocol không chứng minh Antigravity đ�
 
 ## Các TODO có chủ ý
 wheel: chooseWinner/state/animation; RoomBook booking-service và UI stories trả 501. Đừng chữa smoke bằng cách giả kết quả. Smoke CI xanh chưa là release green.
+
+## Preflight và demo
+Hoàn tất checklist tại docs/student/start-here.md trước buổi đầu. Trong 30 phút demo chỉ mở bản clone/fork đã cài, xác nhận folder/SHA tối đa 5 phút; không bắt đầu cài dependencies. Plugin/MCP, test DB, CI/scanner và hosting do GV/TA chuẩn bị/pilot trước slot tương ứng. Sinh viên đọc cấu hình/quyền và sử dụng, không tự dựng lại hạ tầng trong lab.
